@@ -18,32 +18,20 @@ double abs_d(double number) {
 
 
 float min_s(float n1, float n2) {
-    if (n2 < n1) {
-        return n2;
-    }
-    return n1;
+    return n2 < n1 ? n2 : n1;
 }
 
 double min_d(double n1, double n2) {
-    if (n2 < n1) {
-        return n2;
-    }
-    return n1;
+    return n2 < n1 ? n2 : n1;
 }
 
 
 float max_s(float n1, float n2) {
-    if (n2 < n1) {
-        return n1;
-    }
-    return n2;
+    return n2 < n1 ? n1 : n2;
 }
 
 double max_d(double n1, double n2) {
-    if (n2 < n1) {
-        return n1;
-    }
-    return n2;
+    return n2 < n1 ? n1 : n2;
 }
 
 
