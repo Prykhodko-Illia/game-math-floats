@@ -1,7 +1,7 @@
 #pragma once
 #include "task-1.h"
 #include "utils.h"
-#define CHAR_BIT 8
+#define CHAR_BITS 8
 #define SIGN_BIT 1
 
 #define EXPONENT_BITMASK_SINGLE 0X7F800000
@@ -12,15 +12,14 @@
 #define MAX_UINT8 0xFF
 #define MAX_UINT11 0x7FF
 
-
-typedef enum {
-    FP_INFINITE,
-    FP_NAN,
-    FP_NORMAL,
-    FP_SUBNORMAL,
-    FP_ZERO,
-    UNKNOWN
-} FP_CLASSIFICATION;
+typedef enum fp_classification {
+    fp_infinite,
+    fp_nan,
+    fp_normal,
+    fp_subnormal,
+    fp_zero,
+    fp_unknown
+} fp_classification_t;
 
 bool_t is_finite_s(float number);
 bool_t is_finite_d(double number);
@@ -55,5 +54,5 @@ bool_t is_subnormal_d(double number);
 bool_t signbit_s(float number);
 bool_t signbit_d(double number);
 
-FP_CLASSIFICATION fp_classify_s(float number);
-FP_CLASSIFICATION fp_classify_d(double number);
+fp_classification_t fp_classify_s(float number);
+fp_classification_t fp_classify_d(double number);
